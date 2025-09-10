@@ -1,0 +1,6 @@
+{
+  "projects": {
+    "default": "ilias-crm",
+    "prod": "ilias-crm"
+  }
+}
